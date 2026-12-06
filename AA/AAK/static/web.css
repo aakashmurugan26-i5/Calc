@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(135deg,rgba(200, 184, 184, 0), rgba(255, 255, 255, 0)), url('https://images.unsplash.com/photo-1507525428034-b723cf961d3e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxzZWFyY2h8M3x8Y2FsY3VsYXRvcnxlbnwwfHwwfHx8&w=1000&q=80') no-repeat center center/cover;
+}
+.cal {
+  width: 320px;
+  padding: 20px;
+  background: rgba(198, 184, 184, 0);
+  border-radius: 20px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.4);
+}
+.sn {
+  background: rgba(58, 54, 54, 0.2);
+  border-radius: 12px;
+  padding: 15px;
+  margin-bottom: 20px;
+  text-align: right;
+  overflow: hidden;
+}
+.hi {
+  color: #a0a0c0;
+  font-size: 16px;
+  height: 30px;
+}
+.di {
+  color: #ffffff;
+  font-size: 40px;
+  font-weight: bold;
+  margin-top: 8px;
+}
+.bs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+.bs .btn {
+    width: calc(25% - 9px);
+}
+.btn {
+  padding: 18px 0;
+  font-size: 20px;
+  border: none;
+  border-radius: 12px;
+  background: #3a3a55;
+  color: #ffffff;
+  cursor: pointer;
+  transition: 0.15s;
+}
+.btn:hover {
+  background: #4d4d70;
+}
+.btn:active {
+  transform: scale(0.95);
+}
+#operator {
+  background: #ff9f43;
+}
+#operator:hover {
+  background: #ffb066;
+}
+#clear {
+  background: #ff6b6b;
+}
+#clear:hover {
+  background: #ff8e8e;
+}
+#delete {
+  background: #ee5253;
+}
+#delete:hover {
+  background: #ff6b6b;
+}
+#equals {
+  background: #10ac84;
+}
+#equals:hover {
+  background: #1dd1a1;
+}
